@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fffaf5">
+    <meta name="description" content="Explore Dweenie's photo gallery.">
+    <title>Dweenie — Gallery</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html#home" aria-label="Dweenie home">DWEENIE<span>®</span></a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="index.html#music">Music</a>
+        <a href="index.html#story">The story</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="index.html#live">Live</a>
+        <a class="nav-contact" href="index.html#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="gallery-page section-pad" aria-labelledby="gallery-title">
+        <div class="section-topline">
+          <p class="eyebrow">Photo diary / 005</p>
+          <span class="section-number">THE GALLERY</span>
+        </div>
+        <h1 id="gallery-title">Dweenie<br><span>in frames.</span></h1>
+        <div class="story-gallery">
+          <figure class="story-gallery-item">
+            <img src="assets/images/gallery/hnrh7503.jpg" alt="Dweenie in a white shirt and green cap beside a framed portrait." loading="lazy" decoding="async">
+            <figcaption><span>FRAME</span><span>01</span></figcaption>
+          </figure>
+          <figure class="story-gallery-item">
+            <img src="assets/images/gallery/img-4653.jpg" alt="Dweenie posing with three friends indoors." loading="lazy" decoding="async">
+            <figcaption><span>FRAME</span><span>02</span></figcaption>
+          </figure>
+          <figure class="story-gallery-item">
+            <img src="assets/images/gallery/img-4654.jpg" alt="Dweenie standing with three friends." loading="lazy" decoding="async">
+            <figcaption><span>FRAME</span><span>03</span></figcaption>
+          </figure>
+          <figure class="story-gallery-item">
+            <img src="assets/images/gallery/qdfi4366.jpg" alt="Dweenie in a white shirt carrying a duffel bag." loading="lazy" decoding="async">
+            <figcaption><span>FRAME</span><span>04</span></figcaption>
+          </figure>
+          <figure class="story-gallery-item">
+            <img src="assets/images/gallery/sppw2750.jpg" alt="Dweenie in a white shirt and black shorts outdoors." loading="lazy" decoding="async">
+            <figcaption><span>FRAME</span><span>05</span></figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="index.html#home">DWEENIE<span>®</span></a>
+      <p>Warri roots. Lagos frequency. <span id="current-year"></span></p>
+      <nav class="social-links" id="social-links" aria-label="Social links"></nav>
+    </footer>
+    <script src="js/tawk-chat.js" defer></script>
+  </body>
+</html>
